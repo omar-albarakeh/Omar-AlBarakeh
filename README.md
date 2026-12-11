@@ -35,22 +35,22 @@
 
 <img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="360"/>
 
-### 👋 About Me
+###  About Me
 
 I'm a full-stack developer dedicated to creating **user-friendly** and **visually appealing** web applications. Passionate about crafting seamless digital experiences and building robust, scalable architectures.
 
 <br/>
 
-- 🌱 &nbsp;**Learning:** Advanced System Design & Scalable Architectures
-- 💬 &nbsp;**Ask me about:** React, Next.js, JavaScript, PostgreSQL
-- 📫 &nbsp;**Reach me:** omaralbarakeh2@gmail.com
-- ⚡ &nbsp;**Fun fact:** I love turning complex problems into simple, elegant code
+-  &nbsp;**Learning:** Advanced System Design & Scalable Architectures
+-  &nbsp;**Ask me about:** React, Next.js, JavaScript, PostgreSQL
+-  &nbsp;**Reach me:** omaralbarakeh2@gmail.com
+-  &nbsp;**Fun fact:** I love turning complex problems into simple, elegant code
 
 <br clear="both"/>
 
 ---
 
-### 🛠️ Tech Stack
+###  Tech Stack
 
 <div align="center">
 
@@ -93,7 +93,7 @@ I'm a full-stack developer dedicated to creating **user-friendly** and **visuall
 
 ---
 
-### 📊 GitHub Statistics
+###  GitHub Statistics
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=omar-albarakeh&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&title_color=3399FF" height="160em"/>
@@ -109,7 +109,7 @@ I'm a full-stack developer dedicated to creating **user-friendly** and **visuall
 </div>
 
 
-### 🐍 Contribution Snake
+###  Contribution Snake
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/omar-albarakeh/omar-albarakeh/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
