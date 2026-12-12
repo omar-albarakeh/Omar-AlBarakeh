@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:3399FF&height=200&section=header&text=Omar%20Al-Barakeh&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Next.js%20%7C%20Flutter&descAlignY=58&descSize=18&descColor=99ccff&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:3399FF&height=200&section=header&text=Omar%20Al-Barakeh&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20ERP%20Systems%20%7C%20Next.js%20%7C%20Flutter&descAlignY=58&descSize=18&descColor=99ccff&animation=fadeIn" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=3399FF&center=true&vCenter=true&width=600&height=45&lines=Building+scalable+web+applications;Next.js+%26+React+Specialist;Prisma+%26+PostgreSQL+Expert;Flutter+Mobile+Developer;Turning+ideas+into+elegant+code" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=3399FF&center=true&vCenter=true&width=600&height=45&lines=Building+a+full+ERP+system;Accounting+%7C+Inventory+%7C+Sales+%7C+HR;E-commerce+%26+Company+Profiles;Next.js+%2B+Prisma+%2B+PostgreSQL;Flutter+Mobile+Developer" alt="Typing SVG" />
 </div>
 
 <br/>
@@ -37,16 +37,44 @@
 
 ###  About Me
 
-I'm a full-stack developer dedicated to creating **user-friendly** and **visually appealing** web applications. Passionate about crafting seamless digital experiences and building robust, scalable architectures.
+I'm a full-stack developer building **ERP systems** that bring a company's finance, stock, sales and people into one place. I care about **user-friendly** interfaces and robust, scalable architectures.
 
 <br/>
 
+-  &nbsp;**Building:** A full ERP system with e-commerce and company profiles
 -  &nbsp;**Learning:** Advanced System Design & Scalable Architectures
--  &nbsp;**Ask me about:** React, Next.js, JavaScript, PostgreSQL
+-  &nbsp;**Ask me about:** ERP modules, React, Next.js, JavaScript, PostgreSQL
 -  &nbsp;**Reach me:** omaralbarakeh2@gmail.com
 -  &nbsp;**Fun fact:** I love turning complex problems into simple, elegant code
 
 <br clear="both"/>
+
+---
+
+###  Currently Building: ERP System
+
+One platform to run a business, with a web app for daily operations and a Flutter app for work on the go.
+
+| Module | Scope |
+| --- | --- |
+| **Accounting & Finance** | Chart of accounts, journal entries, payables, receivables, financial reports |
+| **Inventory & Purchasing** | Products, warehouses, stock movements, suppliers, purchase orders |
+| **Sales, Invoicing & CRM** | Leads, customers, quotations, sales orders, invoices |
+| **HR & Payroll** | Employees, attendance, leave, payroll |
+| **E-commerce** | Online store connected to the same products, stock and orders |
+| **Company Profiles** | Company information, branding and public profile pages |
+
+```mermaid
+flowchart LR
+    Web["Next.js web app"] --> API["Next.js API"]
+    Store["E-commerce store"] --> API
+    Mobile["Flutter mobile app"] --> API
+    API --> ORM["Prisma"]
+    ORM --> DB[("PostgreSQL")]
+    API --> Cache[("Redis")]
+```
+
+The services are containerized with **Docker**.
 
 ---
 
