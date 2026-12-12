@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:3399FF&height=200&section=header&text=Omar%20Al-Barakeh&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20ERP%20Systems%20%7C%20Next.js%20%7C%20Flutter&descAlignY=58&descSize=18&descColor=99ccff&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:3399FF&height=200&section=header&text=Omar%20Al-Barakeh&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20ERP%20Systems%20%7C%20React%20%7C%20NestJS&descAlignY=58&descSize=18&descColor=99ccff&animation=fadeIn" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=3399FF&center=true&vCenter=true&width=600&height=45&lines=Building+a+full+ERP+system;Accounting+%7C+Inventory+%7C+Sales+%7C+HR;E-commerce+%26+Company+Profiles;Next.js+%2B+Prisma+%2B+PostgreSQL;Flutter+Mobile+Developer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=3399FF&center=true&vCenter=true&width=600&height=45&lines=Building+a+full+ERP+system;Accounting+%7C+Inventory+%7C+Sales+%7C+HR;E-commerce+%26+Company+Profiles;React+%2B+NestJS+%2B+PostgreSQL;Flutter+Mobile+Developer" alt="Typing SVG" />
 </div>
 
 <br/>
@@ -43,7 +43,7 @@ I'm a full-stack developer building **ERP systems** that bring a company's finan
 
 -  &nbsp;**Building:** A full ERP system with e-commerce and company profiles
 -  &nbsp;**Learning:** Advanced System Design & Scalable Architectures
--  &nbsp;**Ask me about:** ERP modules, React, Next.js, JavaScript, PostgreSQL
+-  &nbsp;**Ask me about:** ERP modules, React, NestJS, Next.js, JavaScript, PostgreSQL
 -  &nbsp;**Reach me:** omaralbarakeh2@gmail.com
 -  &nbsp;**Fun fact:** I love turning complex problems into simple, elegant code
 
@@ -66,15 +66,23 @@ One platform to run a business, with a web app for daily operations and a Flutte
 
 ```mermaid
 flowchart LR
-    Web["Next.js web app"] --> API["Next.js API"]
-    Store["E-commerce store"] --> API
-    Mobile["Flutter mobile app"] --> API
-    API --> ORM["Prisma"]
-    ORM --> DB[("PostgreSQL")]
-    API --> Cache[("Redis")]
+    Web["React + Vite web app"] --> Nginx
+    Store["E-commerce store"] --> Nginx
+    Mobile["Flutter mobile app"] --> Nginx
+    subgraph VPS["Ubuntu VPS"]
+        Nginx["Nginx reverse proxy"] --> API["NestJS API"]
+        API --> ORM["Prisma"]
+        ORM --> DB[("PostgreSQL")]
+        API --> Cache[("Redis cache")]
+    end
 ```
 
-The services are containerized with **Docker**.
+| Layer | Technology |
+| --- | --- |
+| **Frontend** | React, Vite |
+| **Backend** | NestJS, Prisma |
+| **Database & Caching** | PostgreSQL, Redis |
+| **Deployment** | Docker, Nginx, Ubuntu VPS |
 
 ---
 
@@ -85,6 +93,7 @@ The services are containerized with **Docker**.
 **Frontend**
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -95,6 +104,7 @@ The services are containerized with **Docker**.
 **Backend & Database**
 
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -112,6 +122,8 @@ The services are containerized with **Docker**.
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
