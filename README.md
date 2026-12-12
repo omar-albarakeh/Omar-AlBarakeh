@@ -43,7 +43,7 @@ I'm a full-stack developer building **ERP systems** that bring a company's finan
 
 -  &nbsp;**Building:** A full ERP system with e-commerce and company profiles
 -  &nbsp;**Learning:** Advanced System Design & Scalable Architectures
--  &nbsp;**Ask me about:** ERP modules, React, NestJS, Next.js, JavaScript, PostgreSQL
+-  &nbsp;**Ask me about:** ERP modules, React, NestJS, TypeScript, PostgreSQL
 -  &nbsp;**Reach me:** omaralbarakeh2@gmail.com
 -  &nbsp;**Fun fact:** I love turning complex problems into simple, elegant code
 
@@ -65,21 +65,38 @@ One platform to run a business, with a web app for daily operations and a Flutte
 | **Company Profiles** | Company information, branding and public profile pages |
 
 ```mermaid
-flowchart LR
-    Web["React + Vite web app"] --> Nginx
-    Store["E-commerce store"] --> Nginx
-    Mobile["Flutter mobile app"] --> Nginx
-    subgraph VPS["Ubuntu VPS"]
-        Nginx["Nginx reverse proxy"] --> API["NestJS API"]
-        API --> ORM["Prisma"]
-        ORM --> DB[("PostgreSQL")]
-        API --> Cache[("Redis cache")]
+flowchart TB
+    subgraph Clients
+        subgraph Web["Web app: React + Vite"]
+            ERP["ERP dashboard"]
+            Store["E-commerce store"]
+            Profiles["Company profiles"]
+        end
+        Mobile["Mobile app: Flutter"]
     end
+
+    subgraph VPS["Ubuntu VPS"]
+        Nginx["Nginx"]
+        Static["React build files"]
+        API["NestJS API"]
+        Redis[("Redis cache")]
+        Prisma["Prisma ORM"]
+        DB[("PostgreSQL")]
+    end
+
+    Web -->|"HTTPS"| Nginx
+    Mobile -->|"HTTPS /api"| Nginx
+    Nginx -->|"serves web pages"| Static
+    Nginx -->|"proxies /api"| API
+    API -->|"1. check cache"| Redis
+    API -->|"2. on cache miss, or to write"| Prisma
+    Prisma --> DB
 ```
 
 | Layer | Technology |
 | --- | --- |
-| **Frontend** | React, Vite |
+| **Web** | React, Vite |
+| **Mobile** | Flutter, Dart |
 | **Backend** | NestJS, Prisma |
 | **Database & Caching** | PostgreSQL, Redis |
 | **Deployment** | Docker, Nginx, Ubuntu VPS |
